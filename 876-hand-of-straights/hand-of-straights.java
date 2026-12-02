@@ -2,7 +2,6 @@ class Solution {
     public boolean isNStraightHand(int[] hand, int groupSize) {
         if (groupSize <= 0 || hand.length % groupSize != 0)
             return false;
-        Arrays.sort(hand);
         TreeMap<Integer, Integer> map = new TreeMap<>();
         for (int i = 0; i < hand.length; i++) {
             map.put(hand[i], map.getOrDefault(hand[i], 0) + 1);
