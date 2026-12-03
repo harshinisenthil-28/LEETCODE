@@ -9,7 +9,7 @@ class Solution {
             add-=nums[i];
             i++;
         }
-        if(j-i+1!=0 && j-i+1==k){
+        if(j-i+1==k){
             maxi=Math.max(maxi,(double)add/k);
         }
       }  
